@@ -1,0 +1,127 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.box{
+    width: 150px;
+    height: 150px;
+    position: relative;
+    background: dodgerblue;
+    animation-name: karobka;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+@keyframes karobka{
+    0%{
+        background: green;
+        top: 0;
+        left: 0;
+    }
+    25%{
+        background: red;
+        top: 0;
+        left: 400px;
+    }
+    50%{
+        background: green;
+        top: 400px;
+        left: 400px;
+    }
+    75%{
+        background: blueviolet;
+        top: 400px;
+        left: 0;
+    }
+    100%{
+        background: dodgerblue;
+        top: 0;
+        left: 0z;
+    }
+
+}
+.btn{
+    width: 250px;
+    height: 50px;
+    background: chocolate;
+    color: white;
+    margin: 100px 10px;
+    border: none;
+    font-size: 20px;
+    border-radius: 5px;
+    animation-name: button;
+    animation-duration: 2s;
+    animation-iteration-count: 2;
+    animation-timing-function: linear;
+    animation-direction: alternate;
+    position: relative;
+}
+@keyframes button {
+    from{
+        left: 0;
+    }
+    to{
+        left: calc(100% - 250px);
+        transform: rotate(360deg);
+    }
+}
+
+span i{
+    font-size: 70px;
+    color: red;
+    margin-left: 100px;
+    animation-name: heart;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+}
+@keyframes heart {
+    0%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(1.2);
+    }
+    100%{
+        transform: scale(1);
+    }
+}
+.photo{
+    width: 600px;
+    height: 200px;
+    margin-left: 100px;
+    animation-name: photo;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+@keyframes photo {
+    0%{
+        margin-top: 0;
+    }
+    50%{
+        margin-top: -20px;
+    }
+    100%{
+        margin-top: 0;
+    }
+}
+.phhoto{
+    width: 600px;
+    height: 200px;
+    margin-left: 100px;
+    animation-name: phhoto;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+@keyframes phhoto {
+    0%{
+        transform: translateY(0px);
+    }
+    50%{
+        transform: translateY(-20px);
+    }
+    100%{
+        transform: translateY(0px);
+    }
+    
+}
